@@ -242,6 +242,45 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     .contact-copy[hidden]{display:none}
     .contact-copy:disabled{cursor:wait;opacity:.7}
     .closing .contact-status{min-height:1.75em;font-size:.875rem;margin:.35rem 0 0}
+
+    .foundation .skill-groups {
+      display: block;
+      margin-bottom: 3rem;
+    }
+    .skill-groups .foundation-item {
+      display: grid;
+      grid-template-columns: 2ch minmax(10rem, .85fr) minmax(0, 2fr);
+      column-gap: 1.25rem;
+      align-items: baseline;
+      padding-block: 1.35rem;
+    }
+    .skill-groups .foundation-item:last-child { border-bottom: 1px solid var(--hairline); }
+    .skill-number {
+      color: var(--wine);
+      font-size: .875rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .foundation-item h3 { font-size: 1.0625rem; }
+    .skill-groups h3 { margin: 0; }
+    .skill-groups ul {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .25rem 1.8rem;
+      list-style: disc;
+      padding-left: 1.1rem;
+    }
+    .skill-groups li + li { margin-top: 0; }
+    .skill-groups li::marker { color: var(--wine); font-size: .75em; }
+    .foundation-grid + .foundation-grid ul { list-style: none; padding: 0; }
+    @media (max-width: 800px) {
+      .skill-groups .foundation-item { grid-template-columns: 2ch minmax(0, 1fr); gap: .55rem .9rem; }
+      .skill-groups ul { grid-column: 2; }
+      .foundation-grid + .foundation-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+    }
+    @media (max-width: 560px) {
+      .skill-groups ul { grid-template-columns: 1fr; }
+      .foundation .skill-groups { margin-bottom: 2rem; }
+    }
   </style>
 </head>
 <body id="top">
@@ -261,7 +300,70 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <article class="job reveal"><div><h3 class="job-company">AnneeMatthew</h3><p class="job-date">Aug 2024 – Nov 2024 · Remote</p></div><div class="job-description"><h3>Creative Design &amp; Marketing Intern</h3><p>Produced digital advertising and email assets within global brand guidelines for an international D2C maternity apparel brand. Managed blog and social content production, version control, handovers, and review coordination in a remote team.</p></div></article>
       <article class="job reveal"><div><h3 class="job-company">Hyatt Regency<br>Yogyakarta</h3><p class="job-date">Jan 2024 – Jul 2024 · Indonesia</p></div><div class="job-description"><h3>Marketing Intern</h3><p>Supported the Marketing Communications Manager with hotel collateral, social content, and promotional activities. Worked within global brand standards and assisted with the coordination of on-site events.</p></div></article>
     </div></section>
-    <section class="foundation" aria-labelledby="foundation-title"><div class="wrap"><p class="eyebrow">Qualifications</p><h2 class="foundation-title" id="foundation-title">Education, tools<br>&amp; <em>professional learning.</em></h2><div class="foundation-grid"><div class="foundation-item"><h3>Education &amp; languages</h3><p><strong>Universitas Gadjah Mada</strong><br>Bachelor of French Literature<br>2020 – 2024 · GPA 3.84/4.00</p><p>Bahasa Indonesia — Native<br>English — Professional working proficiency<br>French — Limited working proficiency</p></div><div class="foundation-item"><h3>Commercial &amp; delivery tools</h3><p><strong>HubSpot CRM:</strong> lead qualification, pipeline tracking, and contact management.</p><p><strong>Excel:</strong> PivotTables, XLOOKUP, and Power Query.</p><p>Microsoft 365, Google Workspace, Slack, Canva, and CorelDRAW.</p></div><div class="foundation-item"><h3>Courses &amp; certifications</h3><ul><li><strong>Inbound Sales</strong><br>HubSpot Academy · 2026</li><li><strong>Sales Hub Software</strong><br>HubSpot Academy · 2026</li><li><strong>Digital Marketing, Tech Sales, Data Analytics &amp; Product Management</strong><br>RevoU × Kampus Merdeka · 2022</li></ul></div></div></div></section>
+    <section class="foundation" aria-labelledby="foundation-title">
+      <div class="wrap">
+        <p class="eyebrow">Skills &amp; qualifications</p>
+        <h2 class="foundation-title" id="foundation-title">Skills, tools<br>&amp; <em>professional learning.</em></h2>
+        <div class="foundation-grid skill-groups">
+          <div class="foundation-item">
+            <span class="skill-number" aria-hidden="true">01</span>
+            <h3>Commercial</h3>
+            <ul>
+              <li>Client acquisition</li>
+              <li>Consultative selling</li>
+              <li>Proposal development</li>
+              <li>Commercial negotiation</li>
+              <li>Account retention</li>
+            </ul>
+          </div>
+          <div class="foundation-item">
+            <span class="skill-number" aria-hidden="true">02</span>
+            <h3>Account delivery</h3>
+            <ul>
+              <li>Client communication</li>
+              <li>Cross-functional coordination</li>
+              <li>Project delivery</li>
+              <li>Account status reporting</li>
+              <li>Approvals &amp; follow-ups</li>
+            </ul>
+          </div>
+          <div class="foundation-item">
+            <span class="skill-number" aria-hidden="true">03</span>
+            <h3>Marketing execution</h3>
+            <ul>
+              <li>Brand-aligned assets</li>
+              <li>Digital ads &amp; email creatives</li>
+              <li>Content coordination</li>
+              <li>Asset handovers &amp; version control</li>
+              <li>Event support</li>
+            </ul>
+          </div>
+        </div>
+        <div class="foundation-grid">
+          <div class="foundation-item">
+            <h3>Tools</h3>
+            <p><strong>HubSpot CRM</strong><br>Lead qualification, pipeline tracking &amp; contact management</p>
+            <p><strong>Excel</strong><br>PivotTables, XLOOKUP &amp; Power Query</p>
+            <p>Microsoft 365 · Google Workspace<br>Slack · Canva · CorelDRAW</p>
+          </div>
+          <div class="foundation-item">
+            <h3>Education &amp; languages</h3>
+            <p><strong>Universitas Gadjah Mada</strong><br>Bachelor of French Literature<br>2020–2024</p>
+            <ul>
+              <li>Bahasa Indonesia — Native</li>
+              <li>English — Professional working proficiency</li>
+              <li>French — Limited working proficiency</li>
+            </ul>
+          </div>
+          <div class="foundation-item">
+            <h3>Professional learning</h3>
+            <p><strong>Inbound Sales</strong><br>HubSpot Academy · 2026</p>
+            <p><strong>Sales Hub Software</strong><br>HubSpot Academy · 2026</p>
+            <p><strong>Digital Marketing, Tech Sales, Data Analytics &amp; Product Management</strong><br>RevoU × Kampus Merdeka · 2022</p>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="closing" aria-labelledby="closing-title"><div class="wrap"><div class="closing-inner reveal"><p class="eyebrow">The next opportunity</p><h2 id="closing-title">Let’s talk about<br><em>what your team needs.</em></h2><p>I’m interested in B2B product marketing opportunities in digital solutions and related businesses, where I can contribute across customer understanding, offer development, and sales coordination.</p><div class="contact-options">
           <a class="pill" id="contact-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=tiurnvt%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email Tiurma Hutabarat in Gmail (opens in a new tab)">tiurnvt@gmail.com</a>
         </div></div></div></section>
